@@ -391,7 +391,7 @@ export default function Home() {
               />
               <audio ref={audioRef} src="/soundintro.mp3" loop preload="auto" />
 
-              <a href="/resume.pdf" download className="mt-4 block text-center px-3 py-2 text-sm bg-cyan-500 text-white rounded-lg">
+              <a href="/cv.pdf" download className="mt-4 block text-center px-3 py-2 text-sm bg-cyan-500 text-white rounded-lg">
                 {t.resume}
               </a>
               <button onClick={() => setLang(nextLang)} className="mt-2 w-full text-xs text-cyan-300 border border-white/10 rounded-lg py-2">
